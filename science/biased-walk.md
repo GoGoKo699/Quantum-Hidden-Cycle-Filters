@@ -99,13 +99,13 @@ r=\lfloor\sqrt t\rfloor,\qquad \ell=\lceil\mu+u+\sqrt t\rceil.
 Here $`\ell-r\ge\mu+u`$, and $`L\ge4t`$ ensures the required frequency range. For every parity-admissible integer $`k`$ in $`[\ell-r/2,\ell+r/2]`$, write $`j=(t+k)/2`$ and $`a=j/t`$. At the stated $`t`$, all such $`a`$ lie in $`[1/2,13/16]`$ and $`|k-\mu|\le u+2\sqrt t`$. Put
 
 ```math
-D(a\|p)=a\log(a/p)+(1-a)\log((1-a)/(1-p)).
+D(a\Vert p)=a\log(a/p)+(1-a)\log((1-a)/(1-p)).
 ```
 
-The second derivative of $`D(a\|p)`$ in its first argument is $`1/[a(1-a)]`$, at most $`256/39\lt 8`$ on the segment from $`p`$ to $`a`$. Both the value and first derivative vanish at $`a=p`$, so $`D(a\|p)\le4(a-p)^2`$. Applying the [factorial remainder bounds](https://doi.org/10.2307/2308012) to the binomial point mass yields
+The second derivative of $`D(a\Vert p)`$ in its first argument is $`1/[a(1-a)]`$, at most $`256/39\lt 8`$ on the segment from $`p`$ to $`a`$. Both the value and first derivative vanish at $`a=p`$, so $`D(a\Vert p)\le4(a-p)^2`$. Applying the [factorial remainder bounds](https://doi.org/10.2307/2308012) to the binomial point mass yields
 
 ```math
-w_k \ge \frac{e^{-1/6}}{\sqrt{2\pi t a(1-a)}}e^{-t D(a\|p)}
+w_k \ge \frac{e^{-1/6}}{\sqrt{2\pi t a(1-a)}}e^{-t D(a\Vert p)}
      \ge \frac{1}{2\sqrt t}
              \exp\!\left(-\frac{(k-\mu)^2}{t}\right).
 ```

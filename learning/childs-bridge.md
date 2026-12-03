@@ -20,9 +20,9 @@ After undoing a diagonal sign gauge, a matrix entry carries the parity of the ed
 For a unitary shift $`S`$, diagonalization allows a scalar function $`f`$ on the unit circle to define the operator $`f(S)`$. In a hidden-label circuit the diagonalization serves as a proof tool. The implementation uses only the available controlled successor and predecessor actions. Orthogonal spectral components let a scalar error bound for a candidate response $`P`$ control the operator error.
 
 ```math
-\|P(S)-f(S)\|=\max_{z\in\mathrm{spec}(S)}|P(z)-f(z)|.
+\lVert P(S)-f(S)\rVert =\max_{z\in\mathrm{spec}(S)}|P(z)-f(z)|.
 ```
 
-The designated circuit block $`B`$ has a physical output on the original system register. For a normalized input $`|\psi\rangle`$, the probability of observing the designated output flag is $`\|B|\psi\rangle\|^2`$. [Model](../science/model.md) · [Implementation](../science/implementation.md)
+The designated circuit block $`B`$ has a physical output on the original system register. For a normalized input $`|\psi\rangle`$, the probability of observing the designated output flag is $`\lVert B|\psi\rangle\rVert ^2`$. [Model](../science/model.md) · [Implementation](../science/implementation.md)
 
 Childs's discussion of signal processing provides the block-encoding perspective. The upper bound on the unit circle uses the generalized Laurent signal-processing result cited in the scientific account. For the biased walk, a direct circuit instead prepares square roots of positive binomial weights, applies a controlled displacement, and reverses the preparation. The walk proof also uses a Fejér trigonometric kernel and a binomial tail estimate. [Implementation](../science/implementation.md) · [Biased walk](../science/biased-walk.md) · [Related work](../references/RELATED_WORK.md)

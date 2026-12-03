@@ -48,11 +48,11 @@ Here $`W(j)=W|j\rangle`$ and likewise for $`V`$. For a fixed input site $`j`$, t
 \begin{aligned}
 \sum_{k=-1}^{1}|a_k|
 &\le \frac1L\sum_{j,k}
-    \|\Pi_{e(j,k)}V(j+k)\|\,
-    \|\Pi_{e(j,k)}W(j)\|\\
+    \lVert \Pi_{e(j,k)}V(j+k)\rVert \,
+    \lVert \Pi_{e(j,k)}W(j)\rVert \\
 &\le \frac1L
-  \left(\sum_{j,k}\|\Pi_{e(j,k)}V(j+k)\|^2\right)^{1/2}
-  \left(\sum_{j,k}\|\Pi_{e(j,k)}W(j)\|^2\right)^{1/2}\\
+  \left(\sum_{j,k}\lVert \Pi_{e(j,k)}V(j+k)\rVert ^2\right)^{1/2}
+  \left(\sum_{j,k}\lVert \Pi_{e(j,k)}W(j)\rVert ^2\right)^{1/2}\\
 &\le1.
 \end{aligned}
 ```

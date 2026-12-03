@@ -6,7 +6,7 @@ Let $`S`$ be the unknown permutation matrix of a single cycle on a known number 
 B_S=(\langle 0|\otimes I)U_S(|0\rangle\otimes I).
 ```
 
-The contract is $`\|B_S-f(S)\|\le\varepsilon`$ in operator norm for every allowed $`S`$, where $`f(S)`$ is defined on the eigenvalues of $`S`$ by the spectral theorem. The block $`B_S`$ is a contraction. Inter-query gates may act on all registers and may depend on the dimension and target function. Their dependence on the unknown permutation comes through the charged queries.
+The contract is $`\lVert B_S-f(S)\rVert \le\varepsilon`$ in operator norm for every allowed $`S`$, where $`f(S)`$ is defined on the eigenvalues of $`S`$ by the spectral theorem. The block $`B_S`$ is a contraction. Inter-query gates may act on all registers and may depend on the dimension and target function. Their dependence on the unknown permutation comes through the charged queries.
 
 **Finite-cycle theorem.** Suppose $`q\lt L/2`$ queries suffice on every single cycle on $`2L`$ labels. There is a Laurent polynomial $`A(z)=\sum_{k=-q}^{q}a_kz^k`$ satisfying
 
@@ -32,7 +32,7 @@ In the subspace spanned by $`|j,-\rangle=|j\rangle\otimes (|0\rangle-|1\rangle)/
 
 ## Averaging the circuit block
 
-Let $`B_\chi^-`$ be the compression of $`B_{S_\chi}`$ to the minus-sheet subspace. This compression is a contraction and satisfies $`\|B_\chi^- - f(T_\chi)\|\le\varepsilon`$. Every entry of a query matrix for this family has degree at most one in the signs. Indeed, the two possible sheet transitions have indicator amplitudes $`(1\pm\chi_j)/2`$ on edge $`j`$, with the same dependence on that sign for the inverse query. The identity branch has no sign dependence. Matrix multiplication through $`q`$ queries, followed by fixed projections, gives each entry of $`B_\chi^-`$ degree at most $`q`$. Reducing squares of signs to one makes these polynomials multilinear.
+Let $`B_\chi^-`$ be the compression of $`B_{S_\chi}`$ to the minus-sheet subspace. This compression is a contraction and satisfies $`\lVert B_\chi^- - f(T_\chi)\rVert \le\varepsilon`$. Every entry of a query matrix for this family has degree at most one in the signs. Indeed, the two possible sheet transitions have indicator amplitudes $`(1\pm\chi_j)/2`$ on edge $`j`$, with the same dependence on that sign for the inverse query. The identity branch has no sign dependence. Matrix multiplication through $`q`$ queries, followed by fixed projections, gives each entry of $`B_\chi^-`$ degree at most $`q`$. Reducing squares of signs to one makes these polynomials multilinear.
 
 Undo each sign gauge before forming the average.
 
@@ -40,7 +40,7 @@ Undo each sign gauge before forming the average.
 M=\mathbb E_\chi[D_\chi B_\chi^- D_\chi].
 ```
 
-The triangle inequality gives $`\|M\|\le1`$ and $`\|M-f(T)\|\le\varepsilon`$. For positions $`j`$ and $`i`$, let $`A_{ji}`$ be the forward arc of edges from $`j`$ to $`i`$. The gauge factor in entry $`(i,j)`$ is
+The triangle inequality gives $`\lVert M\rVert \le1`$ and $`\lVert M-f(T)\rVert \le\varepsilon`$. For positions $`j`$ and $`i`$, let $`A_{ji}`$ be the forward arc of edges from $`j`$ to $`i`$. The gauge factor in entry $`(i,j)`$ is
 
 ```math
 d_i d_j=\prod_{e\in A_{ji}}\delta_e\chi_e.
