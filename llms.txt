@@ -1,0 +1,20 @@
+# Quantum Hidden Cycle Filters
+
+> This project characterizes coherent spectral filtering of hidden single-cycle permutations using successor and predecessor queries. The principal application gives matching drift and precision dependence for a biased random walk.
+
+## Science
+
+- [Model and theorem statements](science/model.md): query access, dimension, target block and accuracy.
+- [Laurent converse](science/laurent-converse.md): two sheets, gauge averaging, cycle symmetry and passage to the unit circle.
+- [Implementation](science/implementation.md): coefficient preparation, controlled powers, error and finite-size folding.
+- [Biased walk](science/biased-walk.md): binomial displacement, Fejér witness and drift/precision law.
+- [One-query separation](science/query-separation.md): attainable coefficient ball and positive-error separation from degree.
+- [Related work](references/RELATED_WORK.md): inherited QSP synthesis, signed-edge reductions and nearby fast-forwarding models.
+
+## Learning and reproduction
+
+- [Learning route](learning/README.md): 30 intrinsic milestones and source bridge.
+- [Childs bridge](learning/childs-bridge.md): Fourier, query polynomials and block encodings.
+- [Verification](verification/README.md): commands and boundaries of the finite checks.
+
+The headline guarantee is operator norm for a normalization-one block. It is uniform in growing cycle dimension and does not assign input-independent postselection probability or a total gate speedup.
